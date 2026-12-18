@@ -1,0 +1,17 @@
+{
+  "name": "ceo-weekly-l10-leadership-meeting",
+  "displayName": "Điều hành cuộc họp ban giám đốc hằng tuần theo chuẩn Level 10 Meeting",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ceo-weekly-l10-leadership-meeting",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Điều hành cuộc họp ban giám đốc hằng tuần theo chuẩn Level 10 Meeting - Chuẩn hóa cuộc họp giao ban lãnh đạo hằng tuần kéo dài đúng 90 phút theo khung Level | AI Skill Chiến lược CEO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ceo-weekly-l10-leadership-meeting cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ceo-weekly-l10-leadership-meeting"
+  ]
+}
